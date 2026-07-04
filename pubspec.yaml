@@ -1,0 +1,48 @@
+name: andry_prestamos
+description: Sistema de control de prestamos tipo SAN para Y&Y PRESTAMOS.
+publish_to: 'none'
+version: 2.2.0+5
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  sqflite: ^2.3.0
+  path_provider: ^2.1.1
+  path: ^1.8.3
+  intl: ^0.20.2
+  share_plus: ^10.1.4
+  url_launcher: ^6.2.2
+
+  # Impresion termica Bluetooth
+  print_bluetooth_thermal: ^1.1.0
+  esc_pos_utils_plus: ^2.0.4
+
+  # Decodificacion de imagenes para ESC/POS (logo en el ticket)
+  image: ^4.1.7
+
+  # Permisos en Android 12+ (BLUETOOTH_CONNECT / SCAN)
+  permission_handler: ^12.0.0
+
+  # Generacion de PDF (recibos / detalle de prestamo)
+  pdf: ^3.10.8
+  printing: ^5.12.0
+
+  # Import/Export JSON de clientes
+  file_picker: ^8.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/yy_logo.png
+    - assets/images/yy_logo_small.png
+    - assets/images/yy_logo_bw.png
